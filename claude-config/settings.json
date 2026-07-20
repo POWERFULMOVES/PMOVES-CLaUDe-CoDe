@@ -1,0 +1,2 @@
+{ "$comment": "Minimal PMOVES bootstrap. Full hooks/skills/MCP substance is a later task.",
+  "env": { "PMOVES_NODE_ID": "z890" } }
